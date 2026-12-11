@@ -1,0 +1,9 @@
+case,polynomial,degree_bound,disjoint_discs,region,min_rouche_margin_lower_bound,working_bits
+exp_square2,denominator,6,6,strictly_outside_domain,[0.00381979047105785344625592221163566188957766560825130021079 +/- 3.81e-60],192
+sqrt_disk3,denominator,6,6,strictly_outside_domain,[0.00405147483955005848280788621677617212856005443380603327408 +/- 3.81e-60],192
+sqrt_disk3,sqrt_analytic_lift_residual,6,6,principal_sheet_and_strictly_inside_disk,[9.70482397572222654420306899099805895262764484172298184149e-11 +/- 3.41e-68],192
+sqrt_disk3,stored_sqrt_error_numerator,13,13,6_inside_inset_and_7_outside_inset,[3.60882038558116225114493768031960174117205390027197555309e-12 +/- 6.33e-70],192
+sqrt_disk4,denominator,6,6,strictly_outside_domain,[0.0130680183151053394121107600557305478067244860569461431777 +/- 3.06e-59],192
+sqrt_disk4,sqrt_analytic_lift_residual,6,6,principal_sheet_and_strictly_inside_disk,[8.56754362108574456498892758411032318436468798862933918545e-9 +/- 4.85e-66],192
+sqrt_disk4,stored_sqrt_error_numerator,13,13,6_inside_inset_and_7_outside_inset,[1.81084795123812642035768148224672922457857528428876528073e-9 +/- 4.85e-66],192
+log_nonconvex,denominator,6,6,strictly_outside_domain,[0.0266974226564567250972693425048262525911507654474840233841 +/- 2.01e-59],192
